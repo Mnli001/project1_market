@@ -18,3 +18,5 @@ public class DBConnection {
         return DriverManager.getConnection(URL, USER, PASSWORD);
     }
 }
+
+// Last verified: 2026-07-05
